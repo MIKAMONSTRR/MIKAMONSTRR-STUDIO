@@ -1,0 +1,16 @@
+name: Build Windows app
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npx --yes electron-builder@26.0.12 --win portable --x64 --publish never "-c.productName=MIKAMONSTRRS STUDIO" "-c.win.artifactName=MIKAMONSTRRS-STUDIO-Windows.exe"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: windows-app
+          path: dist/*.exe
