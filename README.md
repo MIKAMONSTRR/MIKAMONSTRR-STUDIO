@@ -28,5 +28,3 @@ Docked browser, Playlist / Channel Rack / Piano Roll / Mixer workspaces About ta
 ## Notes
 
 This is an early independent DAW project, not a replacement for every feature in commercial DAWs yet. Arrangement audio clips are represented in the timeline and included in WAV export. Live playback currently sequences the pattern clips; imported audio is included during WAV export. More complete live audio clip playback, clip trimming, MIDI file import/export, and a full plugin system are planned.
-
-Keep your v0.2.0 folder as a separate backup. This release does not overwrite it.
